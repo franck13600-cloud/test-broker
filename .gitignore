@@ -1,3 +1,5 @@
 brokerload
 *.json
 !go.mod
+usb/
+*.zip
